@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T05:47:38Z",
+  "generated_at": "2026-12-16T05:49:05Z",
   "installation_id": "d6da43b2-9269-4163-b9a6-8111d7cd155c",
   "integrity_flags": [],
-  "log_head_hash": "431dd2a1e8bdce61edfe50d13709d2b57bb0c5b0988734c044a8c6e861c1f01a",
-  "log_head_seq": 12,
-  "previous_commit": "5fc5e40071c2e7bbf8705e105f246460ccba4b6b",
-  "previous_snapshot_hash": "1ed087b8d411a916009af546282c9d1439e0b08847643517795614cdd66d981a",
+  "log_head_hash": "4f73e8b6672f318d6b1e884cc52133b344bc13cc4e2f207b7a5cc2809727508b",
+  "log_head_seq": 13,
+  "previous_commit": "a19107669bbcadeef90638f9623fe39acd0dc6b5",
+  "previous_snapshot_hash": "6f85f433456bbb7a62a3bc6a7caaffdc6579b0eb090e52ee89d3ba5961ecb35e",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "4ad4262d-5da3-40e1-9742-60ae27609660",
+  "snapshot_id": "d5e98df9-3d83-4d07-9d52-b71eda256f28",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -107,9 +107,12 @@
           },
           {
             "activity_id": "m1-two-sum",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           },
           {
             "activity_id": "m1-valid-anagram",
@@ -118,7 +121,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 8,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m1-big-o-hashing"
@@ -572,10 +575,11 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 56
+    "xp_total": 64
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
-    "work/m1-big-o-hashing/m1-fix-duplicate.py"
+    "work/m1-big-o-hashing/m1-fix-duplicate.py",
+    "work/m1-big-o-hashing/m1-two-sum.py"
   ]
 }
